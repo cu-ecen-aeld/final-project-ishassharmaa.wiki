@@ -3,7 +3,7 @@ TBD: Add your project overview, including goals and motivation. Include at least
 ## Goals:
 ## Motivation:
 ## Block Diagram:
-![Smart Multi-Purpose Temperature Monitoring System](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/assets/123535278/a7df809a-8d4c-4fd9-9260-c8b7c94fa88c)
+![Smart Multi-Purpose Temperature Monitoring System](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/assets/123535278/1cf5ae23-d53b-47cb-a0ab-bb29da72d3d5)
 
 # Target Build System
 This project uses the Buildroot build system. 
