@@ -35,6 +35,7 @@ Not Applicable.
 
 # Source Code Organization
 Raspberry Pi Buildroot Server and temperature sensor implementation will be hosted [here](https://github.com/cu-ecen-aeld/final-project-SrirajVemparala).
+
 Raspberry Pi Buildroot Client and LCD implementation will be hosted [here](https://github.com/cu-ecen-aeld/final-project-ishassharmaa.git).
 
 # Group Overview
