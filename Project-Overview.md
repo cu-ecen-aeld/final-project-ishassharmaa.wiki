@@ -30,7 +30,6 @@ Actuator: HD44780 16 x 2 LCD
 (The boards were borrowed from the department whereas we sourced the sensor and LCD.) 
 
 # Open Source Projects Used
-TBD: Mention any open-source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 * [MLX90641 Temperature sensor](https://www.melexis.com/en/product/MLX90614/Digital-Plug-Play-Infrared-Thermometer-TO-Can).
 * [HD44780 16 x 2 LCD](https://cdn-shop.adafruit.com/datasheets/HD44780.pdf).
 * [Raspberry Pi help](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints).
