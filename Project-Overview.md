@@ -1,17 +1,17 @@
 # Overview
-TBD: In today's healthcare and industrial sectors, non-invasive temperature measurement stands as a cornerstone for ensuring safety and efficiency. This project aims to pioneer a robust system for temperature measurement and monitoring, addressing critical needs within hospitals and industries alike. 
+In today's healthcare and industrial sectors, non-invasive temperature measurement stands as a cornerstone for ensuring safety and efficiency. This project; Smart Multi-Purpose Temperature Monitoring System; aims to pioneer a robust system for temperature measurement and monitoring, addressing critical needs within hospitals and industries alike. 
 
 The primary objective of this endeavor is to engineer a sustainable solution capable of accurate temperature measurement and seamless data monitoring. By harnessing the power of socket communication, the project seeks to efficiently collect data from multiple sources, aggregating it within a centralized client for comprehensive analysis and actionable insights.
 
 ## Goals:
-1. Build a custom Linux Image using Buildroot for the server
-2. Build a custom Linux image using Buildroot for the client
-3.Using I2C protocol Interface MLX90614 temperature sensor
+1. Build a custom Linux Image using Buildroot for the server.
+2. Build a custom Linux image using Buildroot for the client.
+3. Using I2C protocol Interface MLX90614 temperature sensor.
 4. Implement TCP-based socket communication for data transfer.
-5. Interface 16x2 LCD to display sensor value
+5. Interface 16x2 LCD to display sensor value.
 
 ## Motivation:
-The motivation behind this project is to understand and develop the build root build environment on RPi. Learn and understand the challenges for developing I2C drive configuration and GPIO configuration in the RPI environment.
+The motivation behind this project is to understand and develop the build root build environment on RPi. Learn and understand the challenges of developing I2C drive configuration and GPIO configuration in the RPI environment.
 
 ## Block Diagram:
 ![Smart Multi-Purpose Temperature Monitoring System](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/assets/123535278/1cf5ae23-d53b-47cb-a0ab-bb29da72d3d5)
