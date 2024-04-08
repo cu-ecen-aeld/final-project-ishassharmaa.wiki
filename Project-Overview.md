@@ -54,5 +54,5 @@ This project will be done as a team.
 Isha Sharma and Sriraj Vemparala.
 
 # Schedule Page
-The link to the Project Schedule can be found here : [Project Schedule](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/wiki/Project-Schedule)
+The link to the Project Schedule can be found here : [Project Schedule](https://github.com/users/ishassharmaa/projects/1/views/1)
 
