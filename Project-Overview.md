@@ -33,6 +33,7 @@ Actuator: HD44780 16 x 2 LCD
 * [MLX90641 Temperature sensor](https://www.melexis.com/en/product/MLX90614/Digital-Plug-Play-Infrared-Thermometer-TO-Can).
 * [HD44780 16 x 2 LCD](https://cdn-shop.adafruit.com/datasheets/HD44780.pdf).
 * [Raspberry Pi help](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints).
+* [WiringPi](https://github.com/WiringPi/WiringPi)
 
 # Previously Discussed Content
 * Referencing Buildroot build as used in assignment 4.
