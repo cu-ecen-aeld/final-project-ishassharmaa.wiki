@@ -74,6 +74,6 @@ Isha Sharma and Sriraj Vemparala.
 The link to the Project Schedule can be found here : [Project Schedule](https://github.com/users/ishassharmaa/projects/1/views/1)
 
 # Student Demo Videos
-Isha's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/wiki/Isha-Sharma's-Final-Project-Video).4
+Isha's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/wiki/Isha-Sharma's-Final-Project-Video).
 
 Sriraj's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld).
