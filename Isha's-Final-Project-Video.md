@@ -1,7 +1,7 @@
-##Overview
+## Overview
 This page provides an overview of Isha's contribution to the AESD Final Project: Smart Multi-Purpose Temperature Monitoring Systems
 
-##Video Outline
+## Video Outline
 <TODO: insert link to video>
 
 The video demonstrates:
@@ -10,14 +10,14 @@ Setup of widget X
 Connect to widget X using widget Y
 Show feature Z of Widget X
 
-##Challenges
+## Challenges
 My most difficult challenge when implementing this project were:
 
 Challenge 1
 Challenge 2
 ...
 
-##Lessons Learned
+## Lessons Learned
 The most important topics I learned from this project were:
 
 Lesson 1
