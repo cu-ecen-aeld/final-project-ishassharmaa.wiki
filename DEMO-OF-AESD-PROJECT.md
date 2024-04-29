@@ -1,5 +1,5 @@
 ## Overview
-This page provides an overview of Isha's contribution to the AESD Final Project: Smart Multi-Purpose Temperature Monitoring System. 
+This page provides an overview of Sriraj's contribution to the AESD Final Project: Smart Multi-Purpose Temperature Monitoring System. 
 
 ## Video Outline
 The video demonstrates:
@@ -11,13 +11,13 @@ The video demonstrates:
 
 
 ## Challenges
-* Implementing buildroot packages and having WiFi to automatically run at boot. 
-* Figuring out how to make the socket client connect with a particular IP address server
-* Implementing algorithm to take input from the server, save it and display onto LCD.
+* Understanding the SM_BUS and READ_WRITE transactions of I2C protocol on Linux
+* Resolving remote transmission error problems and configuring the config files
+* Implementing buildroot packages and having WiFi to automatically run at boot
+* Developing server for communicating the data with the client
 
 ## Lessons Learned
 * Loading Linux buildroot image for Raspberry Pi.
-* Enabling WiFi and GPIO on RPi buildroot. 
-* Socket Client Connection.
+* Enabling WiFi and I2C on RPi buildroot. 
+* Socket Server Connection.
 * Debugging 
-* Time Management
