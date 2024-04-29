@@ -8,7 +8,7 @@ The video demonstrates:
 * Hardware Setup and Project working demo
 
 ## Demo Video Link
-
+My Demo Video link can be found [here](https://drive.google.com/file/d/1rOtoqaaQ8BYQUbO9MT_hQyFFHsooo6Ub/view?usp=sharing).
 
 ## Challenges
 * Implementing buildroot packages and having WiFi to automatically run at boot. 
