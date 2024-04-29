@@ -76,4 +76,4 @@ The link to the Project Schedule can be found here : [Project Schedule](https://
 # Student Demo Videos
 Isha's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/wiki/Isha-Sharma's-Final-Project-Video).
 
-Sriraj's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld).
+Sriraj's demo video wiki page can be found [here](https://github.com/cu-ecen-aeld/final-project-ishassharmaa/wiki/DEMO-OF-AESD-PROJECT).
