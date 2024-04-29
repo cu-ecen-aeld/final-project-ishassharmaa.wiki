@@ -8,7 +8,7 @@ The video demonstrates:
 * Hardware Setup and Project working demo
 
 ## Demo Video Link
-Demo Video Link: https://drive.google.com/file/d/16ERUiNt6znGtRvxNVdkVgy8KeTBjS_LU/view?usp=drive_link
+Demo Video Link:  [Temperature monitoring](https://drive.google.com/file/d/16ERUiNt6znGtRvxNVdkVgy8KeTBjS_LU/view?usp=drive_link)
 
 ## Challenges
 * Understanding the SM_BUS and READ_WRITE transactions of I2C protocol on Linux
